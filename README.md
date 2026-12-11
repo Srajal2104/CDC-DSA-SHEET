@@ -935,6 +935,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Srajal2104/CDC-DSA-SHEET/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Srajal2104/CDC-DSA-SHEET/tree/master/3884-first-matching-character-from-both-ends) |
 | [3921-score-validator](https://github.com/Srajal2104/CDC-DSA-SHEET/tree/master/3921-score-validator) |
+| [3983-subsequence-after-one-replacement](https://github.com/Srajal2104/CDC-DSA-SHEET/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -1029,6 +1030,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/Srajal2104/CDC-DSA-SHEET/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3643-flip-square-submatrix-vertically](https://github.com/Srajal2104/CDC-DSA-SHEET/tree/master/3643-flip-square-submatrix-vertically) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Srajal2104/CDC-DSA-SHEET/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Srajal2104/CDC-DSA-SHEET/tree/master/3983-subsequence-after-one-replacement) |
 ## Tree
 |  |
 | ------- |
